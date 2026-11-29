@@ -1,0 +1,252 @@
+<section class="page-center long">
+  <div class="glass box info-box">
+
+    <h2>World Countries & Capitals</h2>
+
+<!-- COUNTRY SEARCH -->
+<div class="ars-country-search">
+
+  <input
+    type="search"
+    id="countrySearch"
+    placeholder="Search country or capital..."
+    autocomplete="off"
+  >
+
+  <button type="button" class="ars-search-btn" id="searchBtn">
+    Search
+  </button>
+
+  <button type="button" class="ars-clear-btn" id="clearBtn">
+    Clear
+  </button>
+
+</div>
+
+<div class="ars-search-info">
+  <span id="searchStatus">Showing all countries</span>
+  <span>Results: <strong id="resultCount">195</strong></span>
+</div>
+
+<div class="ars-no-result" id="noResult">
+  No matching country or capital found.
+</div>
+
+    <div class="table-container">
+      <table>
+        <thead>
+          <tr>
+            <th>No.</th>
+            <th>Country Name</th>
+            <th>Capital</th>
+            <th>Population (2025)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>001</td><td>Afghanistan</td><td>Kabul</td><td>43,844,111</td></tr>
+          <tr><td>002</td><td>Albania</td><td>Tirana</td><td>2,349,580</td></tr>
+          <tr><td>003</td><td>Algeria</td><td>Algiers</td><td>47,435,312</td></tr>
+          <tr><td>004</td><td>Andorra</td><td>Andorra la Vella</td><td>82,904</td></tr>
+          <tr><td>005</td><td>Angola</td><td>Luanda</td><td>39,040,039</td></tr>
+          <tr><td>006</td><td>Antigua and Barbuda</td><td>Saint John's</td><td>94,209</td></tr>
+          <tr><td>007</td><td>Argentina</td><td>Buenos Aires</td><td>45,851,378</td></tr>
+          <tr><td>008</td><td>Armenia</td><td>Yerevan</td><td>3,086,700</td></tr>
+          <tr><td>009</td><td>Australia</td><td>Canberra</td><td>27,614,411</td></tr>
+          <tr><td>010</td><td>Austria</td><td>Vienna</td><td>9,208,163</td></tr>
+          <tr><td>011</td><td>Azerbaijan</td><td>Baku</td><td>10,246,996</td></tr>
+          <tr><td>012</td><td>Bahamas</td><td>Nassau</td><td>403,033</td></tr>
+          <tr><td>013</td><td>Bahrain</td><td>Manama</td><td>1,600,366</td></tr>
+          <tr><td>014</td><td>Bangladesh</td><td>Dhaka</td><td>175,686,899</td></tr>
+          <tr><td>015</td><td>Barbados</td><td>Bridgetown</td><td>282,623</td></tr>
+          <tr><td>016</td><td>Belarus</td><td>Minsk</td><td>9,085,991</td></tr>
+          <tr><td>017</td><td>Belgium</td><td>Brussels</td><td>11,941,781</td></tr>
+          <tr><td>018</td><td>Belize</td><td>Belmopan</td><td>422,924</td></tr>
+          <tr><td>019</td><td>Benin</td><td>Porto-Novo</td><td>14,814,460</td></tr>
+          <tr><td>020</td><td>Bhutan</td><td>Thimphu</td><td>796,682</td></tr>
+          <tr><td>021</td><td>Bolivia</td><td>Sucre / La Paz</td><td>12,581,843</td></tr>
+          <tr><td>022</td><td>Bosnia and Herzegovina</td><td>Sarajevo</td><td>3,140,095</td></tr>
+          <tr><td>023</td><td>Botswana</td><td>Gaborone</td><td>2,562,122</td></tr>
+          <tr><td>024</td><td>Brazil</td><td>Brasília</td><td>212,812,405</td></tr>
+          <tr><td>025</td><td>Brunei</td><td>Bandar Seri Begawan</td><td>466,330</td></tr>
+          <tr><td>026</td><td>Bulgaria</td><td>Sofia</td><td>6,433,302</td></tr>
+          <tr><td>027</td><td>Burkina Faso</td><td>Ouagadougou</td><td>24,074,580</td></tr>
+          <tr><td>028</td><td>Burundi</td><td>Bujumbura</td><td>14,390,003</td></tr>
+          <tr><td>029</td><td>Cabo Verde</td><td>Praia</td><td>527,326</td></tr>
+          <tr><td>030</td><td>Cambodia</td><td>Phnom Penh</td><td>17,847,982</td></tr>
+          <tr><td>031</td><td>Cameroon</td><td>Yaoundé</td><td>29,879,337</td></tr>
+          <tr><td>032</td><td>Canada</td><td>Ottawa</td><td>41,651,653</td></tr>
+          <tr><td>033</td><td>Central African Republic</td><td>Bangui</td><td>5,513,282</td></tr>
+          <tr><td>034</td><td>Chad</td><td>N'Djamena</td><td>21,003,705</td></tr>
+          <tr><td>035</td><td>Chile</td><td>Santiago</td><td>19,859,921</td></tr>
+          <tr><td>036</td><td>China</td><td>Beijing</td><td>1,406,585,000</td></tr>
+          <tr><td>037</td><td>Colombia</td><td>Bogotá</td><td>53,425,635</td></tr>
+          <tr><td>038</td><td>Comoros</td><td>Moroni</td><td>882,847</td></tr>
+          <tr><td>039</td><td>Costa Rica</td><td>San José</td><td>5,152,950</td></tr>
+          <tr><td>040</td><td>Croatia</td><td>Zagreb</td><td>3,876,200</td></tr>
+          <tr><td>041</td><td>Cuba</td><td>Havana</td><td>10,937,203</td></tr>
+          <tr><td>042</td><td>Cyprus</td><td>Nicosia</td><td>1,370,754</td></tr>
+          <tr><td>043</td><td>Czechia</td><td>Prague</td><td>10,886,878</td></tr>
+          <tr><td>044</td><td>Côte d’Ivoire</td><td>Yamoussoukro</td><td>32,711,547</td></tr>
+          <tr><td>045</td><td>Democratic Republic of the Congo</td><td>Kinshasa</td><td>112,832,473</td></tr>
+          <tr><td>046</td><td>Denmark</td><td>Copenhagen</td><td>6,009,169</td></tr>
+          <tr><td>047</td><td>Djibouti</td><td>Djibouti</td><td>1,184,076</td></tr>
+          <tr><td>048</td><td>Dominica</td><td>Roseau</td><td>65,871</td></tr>
+          <tr><td>049</td><td>Dominican Republic</td><td>Santo Domingo</td><td>11,520,487</td></tr>
+          <tr><td>050</td><td>Ecuador</td><td>Quito</td><td>18,289,896</td></tr>
+          <tr><td>051</td><td>Egypt</td><td>Cairo</td><td>118,365,995</td></tr>
+          <tr><td>052</td><td>El Salvador</td><td>San Salvador</td><td>6,365,503</td></tr>
+          <tr><td>053</td><td>Equatorial Guinea</td><td>Malabo</td><td>1,938,431</td></tr>
+          <tr><td>054</td><td>Eritrea</td><td>Asmara</td><td>3,607,003</td></tr>
+          <tr><td>055</td><td>Estonia</td><td>Tallinn</td><td>1,366,475</td></tr>
+          <tr><td>056</td><td>Eswatini</td><td>Lobamba</td><td>1,256,174</td></tr>
+          <tr><td>057</td><td>Ethiopia</td><td>Addis Ababa</td><td>135,472,051</td></tr>
+          <tr><td>058</td><td>Fiji</td><td>Suva</td><td>933,154</td></tr>
+          <tr><td>059</td><td>Finland</td><td>Helsinki</td><td>5,646,436</td></tr>
+          <tr><td>060</td><td>France</td><td>Paris</td><td>68,720,337</td></tr>
+          <tr><td>061</td><td>Gabon</td><td>Libreville</td><td>2,593,130</td></tr>
+          <tr><td>062</td><td>Gambia</td><td>Banjul</td><td>2,822,093</td></tr>
+          <tr><td>063</td><td>Georgia</td><td>Tbilisi</td><td>3,935,766</td></tr>
+          <tr><td>064</td><td>Germany</td><td>Berlin</td><td>83,491,249</td></tr>
+          <tr><td>065</td><td>Ghana</td><td>Accra</td><td>35,064,272</td></tr>
+          <tr><td>066</td><td>Greece</td><td>Athens</td><td>10,413,962</td></tr>
+          <tr><td>067</td><td>Grenada</td><td>St. George's</td><td>117,303</td></tr>
+          <tr><td>068</td><td>Guatemala</td><td>Guatemala City</td><td>18,687,881</td></tr>
+          <tr><td>069</td><td>Guinea</td><td>Conakry</td><td>15,099,727</td></tr>
+          <tr><td>070</td><td>Guinea-Bissau</td><td>Bissau</td><td>2,249,515</td></tr>
+          <tr><td>071</td><td>Guyana</td><td>Georgetown</td><td>835,986</td></tr>
+          <tr><td>072</td><td>Haiti</td><td>Port-au-Prince</td><td>11,906,095</td></tr>
+          <tr><td>073</td><td>Honduras</td><td>Tegucigalpa</td><td>11,005,850</td></tr>
+          <tr><td>074</td><td>Hungary</td><td>Budapest</td><td>9,514,251</td></tr>
+          <tr><td>075</td><td>Iceland</td><td>Reykjavik</td><td>392,404</td></tr>
+          <tr><td>076</td><td>India</td><td>New Delhi</td><td>1,463,865,525</td></tr>
+          <tr><td>077</td><td>Indonesia</td><td>Jakarta</td><td>285,721,236</td></tr>
+          <tr><td>078</td><td>Iran</td><td>Tehran</td><td>92,417,681</td></tr>
+          <tr><td>079</td><td>Iraq</td><td>Baghdad</td><td>47,020,774</td></tr>
+          <tr><td>080</td><td>Ireland</td><td>Dublin</td><td>5,484,367</td></tr>
+          <tr><td>081</td><td>Israel</td><td>Jerusalem</td><td>10,122,800</td></tr>
+          <tr><td>082</td><td>Italy</td><td>Rome</td><td>58,915,656</td></tr>
+          <tr><td>083</td><td>Jamaica</td><td>Kingston</td><td>2,837,077</td></tr>
+          <tr><td>084</td><td>Japan</td><td>Tokyo</td><td>123,366,734</td></tr>
+          <tr><td>085</td><td>Jordan</td><td>Amman</td><td>11,520,684</td></tr>
+          <tr><td>086</td><td>Kazakhstan</td><td>Astana</td><td>20,843,754</td></tr>
+          <tr><td>087</td><td>Kenya</td><td>Nairobi</td><td>57,532,493</td></tr>
+          <tr><td>088</td><td>Kiribati</td><td>South Tarawa</td><td>136,488</td></tr>
+          <tr><td>089</td><td>Kuwait</td><td>Kuwait City</td><td>4,865,298</td></tr>
+          <tr><td>090</td><td>Kyrgyzstan</td><td>Bishkek</td><td>7,343,064</td></tr>
+          <tr><td>091</td><td>Laos</td><td>Vientiane</td><td>7,873,046</td></tr>
+          <tr><td>092</td><td>Latvia</td><td>Riga</td><td>1,847,785</td></tr>
+          <tr><td>093</td><td>Lebanon</td><td>Beirut</td><td>5,849,421</td></tr>
+          <tr><td>094</td><td>Lesotho</td><td>Maseru</td><td>2,363,325</td></tr>
+          <tr><td>095</td><td>Liberia</td><td>Monrovia</td><td>5,731,206</td></tr>
+          <tr><td>096</td><td>Libya</td><td>Tripoli</td><td>7,458,555</td></tr>
+          <tr><td>097</td><td>Liechtenstein</td><td>Vaduz</td><td>41,024</td></tr>
+          <tr><td>098</td><td>Lithuania</td><td>Vilnius</td><td>2,888,774</td></tr>
+          <tr><td>099</td><td>Luxembourg</td><td>Luxembourg</td><td>686,970</td></tr>
+          <tr><td>100</td><td>Madagascar</td><td>Antananarivo</td><td>32,740,678</td></tr>
+          <tr><td>101</td><td>Malawi</td><td>Lilongwe</td><td>22,216,120</td></tr>
+          <tr><td>102</td><td>Malaysia</td><td>Kuala Lumpur</td><td>35,977,838</td></tr>
+          <tr><td>103</td><td>Maldives</td><td>Malé</td><td>529,676</td></tr>
+          <tr><td>104</td><td>Mali</td><td>Bamako</td><td>25,198,821</td></tr>
+          <tr><td>105</td><td>Malta</td><td>Valletta</td><td>579,704</td></tr>
+          <tr><td>106</td><td>Marshall Islands</td><td>Majuro</td><td>36,282</td></tr>
+          <tr><td>107</td><td>Mauritania</td><td>Nouakchott</td><td>5,315,065</td></tr>
+          <tr><td>108</td><td>Mauritius</td><td>Port Louis</td><td>1,243,741</td></tr>
+          <tr><td>109</td><td>Mexico</td><td>Mexico City</td><td>131,946,900</td></tr>
+          <tr><td>110</td><td>Micronesia</td><td>Palikir</td><td>113,683</td></tr>
+          <tr><td>111</td><td>Moldova</td><td>Chișinău</td><td>2,360,527</td></tr>
+          <tr><td>112</td><td>Monaco</td><td>Monaco</td><td>38,341</td></tr>
+          <tr><td>113</td><td>Mongolia</td><td>Ulaanbaatar</td><td>3,568,978</td></tr>
+          <tr><td>114</td><td>Montenegro</td><td>Podgorica</td><td>623,129</td></tr>
+          <tr><td>115</td><td>Morocco</td><td>Rabat</td><td>38,430,770</td></tr>
+          <tr><td>116</td><td>Mozambique</td><td>Maputo</td><td>35,631,653</td></tr>
+          <tr><td>117</td><td>Myanmar</td><td>Naypyidaw</td><td>54,850,648</td></tr>
+          <tr><td>118</td><td>Namibia</td><td>Windhoek</td><td>3,092,816</td></tr>
+          <tr><td>119</td><td>Nauru</td><td>Yaren</td><td>12,025</td></tr>
+          <tr><td>120</td><td>Nepal</td><td>Kathmandu</td><td>29,618,118</td></tr>
+          <tr><td>121</td><td>Netherlands</td><td>Amsterdam</td><td>18,087,633</td></tr>
+          <tr><td>122</td><td>New Zealand</td><td>Wellington</td><td>5,324,700</td></tr>
+          <tr><td>123</td><td>Nicaragua</td><td>Managua</td><td>7,007,502</td></tr>
+          <tr><td>124</td><td>Niger</td><td>Niamey</td><td>27,917,831</td></tr>
+          <tr><td>125</td><td>Nigeria</td><td>Abuja</td><td>237,527,782</td></tr>
+          <tr><td>126</td><td>North Korea</td><td>Pyongyang</td><td>26,571,036</td></tr>
+          <tr><td>127</td><td>North Macedonia</td><td>Skopje</td><td>1,820,909</td></tr>
+          <tr><td>128</td><td>Norway</td><td>Oslo</td><td>5,610,870</td></tr>
+          <tr><td>129</td><td>Oman</td><td>Muscat</td><td>5,494,691</td></tr>
+          <tr><td>130</td><td>Pakistan</td><td>Islamabad</td><td>255,219,554</td></tr>
+          <tr><td>131</td><td>Palau</td><td>Ngerulmud</td><td>17,663</td></tr>
+          <tr><td>132</td><td>Palestine</td><td>Ramallah</td><td>5,413,596</td></tr>
+          <tr><td>133</td><td>Panama</td><td>Panama City</td><td>4,571,189</td></tr>
+          <tr><td>134</td><td>Papua New Guinea</td><td>Port Moresby</td><td>10,762,817</td></tr>
+          <tr><td>135</td><td>Paraguay</td><td>Asunción</td><td>7,013,078</td></tr>
+          <tr><td>136</td><td>Peru</td><td>Lima</td><td>34,576,665</td></tr>
+          <tr><td>137</td><td>Philippines</td><td>Manila</td><td>116,786,962</td></tr>
+          <tr><td>138</td><td>Poland</td><td>Warsaw</td><td>36,435,861</td></tr>
+          <tr><td>139</td><td>Portugal</td><td>Lisbon</td><td>10,804,871</td></tr>
+          <tr><td>140</td><td>Qatar</td><td>Doha</td><td>2,972,215</td></tr>
+          <tr><td>141</td><td>Republic of the Congo</td><td>Brazzaville</td><td>6,484,437</td></tr>
+          <tr><td>142</td><td>Romania</td><td>Bucharest</td><td>19,020,271</td></tr>
+          <tr><td>143</td><td>Russia</td><td>Moscow</td><td>143,513,328</td></tr>
+          <tr><td>144</td><td>Rwanda</td><td>Kigali</td><td>14,569,341</td></tr>
+          <tr><td>145</td><td>Saint Kitts and Nevis</td><td>Basseterre</td><td>46,922</td></tr>
+          <tr><td>146</td><td>Saint Lucia</td><td>Castries</td><td>180,149</td></tr>
+          <tr><td>147</td><td>Saint Vincent and the Grenadines</td><td>Kingstown</td><td>99,924</td></tr>
+          <tr><td>148</td><td>Samoa</td><td>Apia</td><td>219,306</td></tr>
+          <tr><td>149</td><td>San Marino</td><td>San Marino</td><td>34,109</td></tr>
+          <tr><td>150</td><td>Sao Tome and Principe</td><td>São Tomé</td><td>240,254</td></tr>
+          <tr><td>151</td><td>Saudi Arabia</td><td>Riyadh</td><td>36,973,555</td></tr>
+          <tr><td>152</td><td>Senegal</td><td>Dakar</td><td>18,931,966</td></tr>
+          <tr><td>153</td><td>Serbia</td><td>Belgrade</td><td>6,549,143</td></tr>
+          <tr><td>154</td><td>Seychelles</td><td>Victoria</td><td>122,730</td></tr>
+          <tr><td>155</td><td>Sierra Leone</td><td>Freetown</td><td>8,819,794</td></tr>
+          <tr><td>156</td><td>Singapore</td><td>Singapore</td><td>6,111,175</td></tr>
+          <tr><td>157</td><td>Slovakia</td><td>Bratislava</td><td>5,413,813</td></tr>
+          <tr><td>158</td><td>Slovenia</td><td>Ljubljana</td><td>2,130,986</td></tr>
+          <tr><td>159</td><td>Solomon Islands</td><td>Honiara</td><td>838,645</td></tr>
+          <tr><td>160</td><td>Somalia</td><td>Mogadishu</td><td>19,654,739</td></tr>
+          <tr><td>161</td><td>South Africa</td><td>Pretoria / Cape Town / Bloemfontein</td><td>64,747,319</td></tr>
+          <tr><td>162</td><td>South Korea</td><td>Seoul</td><td>51,684,564</td></tr>
+          <tr><td>163</td><td>South Sudan</td><td>Juba</td><td>12,188,788</td></tr>
+          <tr><td>164</td><td>Spain</td><td>Madrid</td><td>49,355,143</td></tr>
+          <tr><td>165</td><td>Sri Lanka</td><td>Sri Jayawardenepura Kotte</td><td>21,756,000</td></tr>
+          <tr><td>166</td><td>Sudan</td><td>Khartoum</td><td>51,662,147</td></tr>
+          <tr><td>167</td><td>Suriname</td><td>Paramaribo</td><td>639,850</td></tr>
+          <tr><td>168</td><td>Sweden</td><td>Stockholm</td><td>10,596,620</td></tr>
+          <tr><td>169</td><td>Switzerland</td><td>Bern</td><td>9,092,436</td></tr>
+          <tr><td>170</td><td>Syria</td><td>Damascus</td><td>25,620,427</td></tr>
+          <tr><td>171</td><td>Tajikistan</td><td>Dushanbe</td><td>10,786,734</td></tr>
+          <tr><td>172</td><td>Tanzania</td><td>Dodoma</td><td>70,545,865</td></tr>
+          <tr><td>173</td><td>Thailand</td><td>Bangkok</td><td>71,619,863</td></tr>
+          <tr><td>174</td><td>Timor-Leste</td><td>Dili</td><td>1,418,517</td></tr>
+          <tr><td>175</td><td>Togo</td><td>Lomé</td><td>8,591,626</td></tr>
+          <tr><td>176</td><td>Tonga</td><td>Nuku'alofa</td><td>103,742</td></tr>
+          <tr><td>177</td><td>Trinidad and Tobago</td><td>Port of Spain</td><td>1,367,764</td></tr>
+          <tr><td>178</td><td>Tunisia</td><td>Tunis</td><td>12,348,573</td></tr>
+          <tr><td>179</td><td>Turkmenistan</td><td>Ashgabat</td><td>7,618,847</td></tr>
+          <tr><td>180</td><td>Tuvalu</td><td>Funafuti</td><td>9,492</td></tr>
+          <tr><td>181</td><td>Türkiye</td><td>Ankara</td><td>85,878,556</td></tr>
+          <tr><td>182</td><td>Uganda</td><td>Kampala</td><td>51,384,894</td></tr>
+          <tr><td>183</td><td>Ukraine</td><td>Kyiv</td><td>38,980,376</td></tr>
+          <tr><td>184</td><td>United Arab Emirates</td><td>Abu Dhabi</td><td>11,513,149</td></tr>
+          <tr><td>185</td><td>United Kingdom</td><td>London</td><td>69,487,000</td></tr>
+          <tr><td>186</td><td>United States</td><td>Washington, D.C.</td><td>341,784,857</td></tr>
+          <tr><td>187</td><td>Uruguay</td><td>Montevideo</td><td>3,384,688</td></tr>
+          <tr><td>188</td><td>Uzbekistan</td><td>Tashkent</td><td>37,053,428</td></tr>
+          <tr><td>189</td><td>Vanuatu</td><td>Port Vila</td><td>335,169</td></tr>
+          <tr><td>190</td><td>Vatican City</td><td>Vatican City</td><td>Not available</td></tr>
+          <tr><td>191</td><td>Venezuela</td><td>Caracas</td><td>28,516,896</td></tr>
+          <tr><td>192</td><td>Vietnam</td><td>Hanoi</td><td>101,598,527</td></tr>
+          <tr><td>193</td><td>Yemen</td><td>Sana'a</td><td>41,773,878</td></tr>
+          <tr><td>194</td><td>Zambia</td><td>Lusaka</td><td>21,913,874</td></tr>
+          <tr><td>195</td><td>Zimbabwe</td><td>Harare</td><td>16,950,795</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="table-note">
+      Total Countries: 195 | Population reference year: 2025.
+      Population figures are estimates, not live population counts.
+    </p>
+
+  </div>
+<script src="../JS/country-search.js"></script>
+</section>

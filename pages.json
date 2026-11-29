@@ -15,13 +15,13 @@
     "path": "page/start.html"
   },
   {
-    "name": "myPage",
-    "title": "My Page",
-    "path": "page/myPage.html"
+    "name": "India",
+    "title": "India",
+    "path": "page/IndiaState.html"
   },
   {
-    "name": "contact",
-    "title": "Contact",
-    "path": "page/contact.html"
+    "name": "AllCountry",
+    "title" : "AllCountry",
+    "path" : "page/AllCountry.html"
   }
 ]
