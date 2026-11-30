@@ -57,7 +57,7 @@ ADVANCE-RENDARING-SYSTEM/
 
 ---
 
-## Add a new page (2 steps — framework style)
+## Add a new page
 
 1. Create `page/contact.html`  
    Content only (section / div). **No** `<html>` / `<head>` / `<body>`.

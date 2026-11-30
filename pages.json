@@ -23,5 +23,10 @@
     "name": "AllCountry",
     "title" : "AllCountry",
     "path" : "page/AllCountry.html"
+  },
+  {
+    "name" : "People",
+    "title" : "People",
+    "path" : "page/People.html"
   }
 ]
