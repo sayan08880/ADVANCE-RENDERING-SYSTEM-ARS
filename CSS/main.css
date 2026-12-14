@@ -297,11 +297,13 @@ body {
     border-color: var(--glass-border);
 }
 
-/* Hamburger button: hidden on desktop */
+/* Hamburger button: hidden on desktop (no toggle element in current HTML) */
 
 .nav-toggle {
     display: none;
-   /* ============================================================
+}
+
+/* ============================================================
    GITHUB SOURCE CODE BUTTON
    ============================================================ */
 
@@ -340,7 +342,6 @@ body {
 
 .github-btn svg {
     flex-shrink: 0;
-}
 }
 
 /* ============================================================
@@ -914,11 +915,15 @@ body {
     body {
         min-width: 320px;
     }
-       /* GITHUB BUTTON */
+    /* GITHUB BUTTON — icon-only, rounder pill shape on mobile */
 
     .github-btn {
-        padding: 8px 10px;
-        border-radius: 9px;
+        padding: 8px;
+        border-radius: 10px;
+        gap: 0;
+        min-width: 36px;
+        min-height: 36px;
+        justify-content: center;
     }
 
     .github-btn span {

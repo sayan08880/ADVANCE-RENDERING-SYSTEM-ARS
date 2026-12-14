@@ -41,11 +41,11 @@
    * (e.g. opened via file://). Keep in sync with pages.json.
    */
   const FALLBACK_PAGES = [
-    { name: "info",    title: "Info",    path: "page/info.html" },
-    { name: "status",  title: "Status",  path: "page/status.html" },
-    { name: "start",   title: "Start",   path: "page/start.html" },
-    { name: "myPage",  title: "My Page", path: "page/myPage.html" },
-    { name: "contact", title: "Contact", path: "page/contact.html" }
+    { name: "info",       title: "Info",       path: "page/info.html" },
+    { name: "status",     title: "Status",     path: "page/status.html" },
+    { name: "start",      title: "Start",      path: "page/start.html" },
+    { name: "India",      title: "India",      path: "page/IndiaState.html" },
+    { name: "AllCountry", title: "AllCountry", path: "page/AllCountry.html" }
   ];
 
   function boot(pages) {
