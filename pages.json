@@ -13,15 +13,5 @@
     "name": "start",
     "title": "Start",
     "path": "page/start.html"
-  },
-  {
-    "name": "India",
-    "title": "India",
-    "path": "page/IndiaState.html"
-  },
-  {
-    "name": "AllCountry",
-    "title" : "AllCountry",
-    "path" : "page/AllCountry.html"
   }
 ]
