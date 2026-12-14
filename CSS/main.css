@@ -1276,6 +1276,7 @@ body {
 
     .btn:hover,
     .stat:hover,
+    .github-btn:hover,
     .ars-search-btn:hover,
     .ars-clear-btn:hover {
         transform: none;
